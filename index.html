@@ -14,10 +14,6 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
     <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
@@ -158,7 +154,6 @@
         >
           <span
             class="material-symbols-outlined text-primary"
-            data-weight="fill"
             style="font-variation-settings: &quot;FILL&quot; 1"
             >eco</span
           >
@@ -172,22 +167,22 @@
             >Profil</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="katalog_produk.html"
             >Produk</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="manfaat.html"
             >Manfaat</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="dokumentasi_kegiatan.html"
             >Kegiatan</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="kontak_pemesanan.html"
             >Kontak</a
           >
@@ -201,11 +196,58 @@
           </a>
         </div>
         <!-- Mobile Menu Button -->
-        <button aria-label="Menu" class="md:hidden text-primary p-2">
-          <span class="material-symbols-outlined">menu</span>
+        <button
+          id="mobile-menu-button"
+          aria-label="Menu"
+          class="md:hidden text-primary p-2 focus:outline-none"
+        >
+          <span id="menu-icon" class="material-symbols-outlined text-2xl"
+            >menu</span
+          >
         </button>
       </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden px-margin-mobile pt-2 pb-6 border-t border-primary/10 bg-surface dark:bg-surface-container-lowest"
+      >
+        <div class="flex flex-col gap-4">
+          <a
+            class="text-primary font-bold py-1 border-b border-primary/10"
+            href="index.html"
+            >Profil</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="katalog_produk.html"
+            >Produk</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="manfaat.html"
+            >Manfaat</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="dokumentasi_kegiatan.html"
+            >Kegiatan</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="kontak_pemesanan.html"
+            >Kontak</a
+          >
+          <a
+            class="inline-flex items-center justify-center w-full px-6 py-3 mt-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors duration-300"
+            href="#"
+          >
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
     </nav>
+
     <main>
       <!-- Hero Section -->
       <section
@@ -218,7 +260,7 @@
           ></div>
           <img
             class="w-full h-full object-cover object-center"
-            data-alt="A sweeping, cinematic wide shot of an Indonesian agricultural landscape at sunrise. Local women farmers in traditional but practical clothing are tending to vibrant green crops. The lighting is soft and golden, casting long shadows. The mood is authentic, nurturing, and high-quality, embodying 'Modern Rurality'. The color palette is dominated by fresh greens, earthy terracottas, and a bright sky."
+            data-alt="A sweeping, cinematic wide shot of an Indonesian agricultural landscape at sunrise."
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj80liQ9oiYUcV231qtMFd5msx2M-kv67RI8YCBJDGts-6titC13Oj2eAXZ42benyItg41NlycQ1QMB4CTGSmpkX6zX7UBphUqgjv2awb7MJUqxBXpR8HmBhTqIb552LrwzyVpE9nsU-AW-83MWaN8BXOdynOUWpODW6V2ZbQymEDS0vPOp4wjOHJXIS5q4aAt8sxBiXPF-N7XIVEquvhNz3mUR7_uYInaVLV1ilRZ-O_8TiJdeomf1g"
           />
         </div>
@@ -270,6 +312,7 @@
           </div>
         </div>
       </section>
+
       <!-- Section 1: Profil Usaha (Story Block) -->
       <section
         class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest"
@@ -281,15 +324,13 @@
               <div class="aspect-[4/5] rounded-xl overflow-hidden relative">
                 <img
                   class="w-full h-full object-cover"
-                  data-alt="A close-up, high-quality portrait of a smiling Indonesian woman farmer holding a woven basket full of freshly harvested, vibrant organic vegetables. The lighting is natural and flattering, emphasizing the texture of the vegetables and the authenticity of the moment. The background is a soft-focus green field. The overall tone is warm, professional, and trustworthy."
+                  data-alt="A close-up, high-quality portrait of a smiling Indonesian woman farmer holding a woven basket."
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkm_GXvaxY1pupP3ffCgL4FMvFqj4fi3weo2_5xbQ15vasvTCVssQC_tJ-dC1suGUsZ4bkILpEVl0MHN5yT-F8zkmkQDGmxNR7nf2oXkSleVzq5fFfBoxeIO1KpQCnaZ4W3hspQI1EpibaB0INBB8wqDe6tWp74N2S6B6gkArwEbmvQlSELwsulwiwbjdppzDT7mfEsSxAj29wP04fIvOgL_ULYIND5TyAds0gTs94XNaWuP2ZxruhSA"
                 />
               </div>
-              <!-- Decorative element -->
               <div
                 class="absolute -bottom-8 -right-8 w-48 h-48 bg-tertiary-fixed-dim/30 rounded-full blur-3xl -z-10"
               ></div>
-              <!-- Floating Badge -->
               <div
                 class="absolute top-8 -left-8 bg-surface p-4 rounded-xl shadow-sm border border-primary/10 flex items-center gap-4 animate-bounce"
                 style="animation-duration: 3s"
@@ -375,6 +416,7 @@
           </div>
         </div>
       </section>
+
       <!-- Section 2: Manfaat Produk (Bento Grid) -->
       <section
         class="py-24 px-margin-mobile md:px-margin-desktop bg-surface"
@@ -399,14 +441,14 @@
           </div>
           <!-- Bento Grid Layout -->
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
-            <!-- Card 1: Large Span -->
+            <!-- Card 1 -->
             <div
               class="md:col-span-2 md:row-span-2 rounded-2xl bg-surface-container-lowest border border-primary/10 overflow-hidden group hover:border-primary/30 transition-colors duration-300 flex flex-col"
             >
               <div class="h-1/2 w-full overflow-hidden">
                 <img
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                  data-alt="A top-down, flat-lay style photograph of various fresh, organic vegetables arranged neatly on a clean white surface. Soft natural lighting emphasizes the vibrant colors and fresh textures of the produce. Minimalist composition with a subtle sage green border implied by the lighting. The aesthetic is clean, modern, and appetizing."
+                  data-alt="A top-down, flat-lay style photograph of various fresh, organic vegetables."
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu4AIHWJD-wFkvnwpFCW1pQsQRP_bO1vgu5isihw4csuXn7vLI-7EJk3EkLbngZiEPWqqGBluKIDax1HRnY1QeH52MS87K4inFSyLXyqzKUufSiH8cWiYVfEOGE5EtTLmFSt-m3SI3toiaBoaKwk1Q5wcauO9ROKm9IHADR3XjGAcga0yBbSwevRnGhfP-UX4Bu8NEYHTP7xwEgtjd551fxWQq4ZVPoiXZJJcOeehpJTFGGU5hK6weqA"
                 />
               </div>
@@ -474,13 +516,13 @@
                 </p>
               </div>
             </div>
-            <!-- Card 4: Horizontal -->
+            <!-- Card 4 -->
             <div
               class="md:col-span-3 rounded-2xl bg-primary text-on-primary p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 overflow-hidden relative"
             >
               <div
                 class="absolute inset-0 opacity-10 bg-[url('placeholder')] bg-cover bg-center"
-                data-alt="A subtle, abstract background pattern featuring delicate, stylized leaf silhouettes in monochrome. The texture adds depth to a solid color background without being distracting. Modern, organic, and elegant."
+                data-alt="A subtle, abstract background pattern featuring delicate leaf silhouettes."
                 style="
                   background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCvL7X14xbauoZ3OxyzKRtUG45t-p-SYkXBHAW6-24VnAkOJkB8GhCwinaTT7fbc5at_V_ys7k5CLrSVkJoic53chSXbZn8WQxNsOYflI4FZuYoMGpWlGv_wZ_Oos3pMCX-5wVRVO9dNimHp16BcnFim5V3mxwtqG6dbqrl8OBeCT9ZtyVSObc2ffBbs0E26jFs17w2oulovIbAJAdLRGPIUssWeuqbtelxxgp1BYBQr0L2FERILMFBUg&quot;);
                 "
@@ -510,68 +552,90 @@
         </div>
       </section>
     </main>
+
     <!-- Footer -->
     <footer
-      class="bg-surface-container-low dark:bg-surface-container-lowest w-full pb-stack-lg border-t border-primary/10 pt-12"
+      class="bg-surface-container-low dark:bg-surface-container-lowest font-body-md text-body-md w-full mt-stack-lg"
     >
       <div
-        class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+        class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto border-t border-primary/10"
       >
-        <div class="col-span-1 md:col-span-1 mb-stack-md md:mb-0">
-          <div class="flex items-center gap-2 mb-4">
-            <span
-              class="material-symbols-outlined text-primary text-3xl"
-              style="font-variation-settings: &quot;FILL&quot; 1"
-              >eco</span
-            >
-            <span
-              class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight"
-              >KWT Sitara</span
-            >
-          </div>
-          <p class="font-caption text-caption text-on-surface-variant">
-            © 2024 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
+        <div class="col-span-1 md:col-span-1 space-y-4">
+          <p
+            class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed"
+          >
+            KWT Sitara
+          </p>
+          <p
+            class="text-on-surface-variant dark:text-on-surface-variant text-sm"
+          >
+            Menyemai kebaikan, menuai kesejahteraan bersama petani perempuan
+            lokal.
           </p>
         </div>
         <div
-          class="col-span-1 md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-sm md:justify-end items-start pt-2"
+          class="col-span-1 md:col-span-2 flex flex-wrap gap-x-8 gap-y-4 items-center md:justify-center"
         >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="#"
             >Tentang KWT</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="#"
             >Katalog</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="#"
             >Panduan Pemesanan</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="#"
             >Lokasi</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="#"
             >Kebijakan Privasi</a
           >
         </div>
+        <div class="col-span-1 md:col-span-1 flex items-center md:justify-end">
+          <p
+            class="text-on-surface-variant dark:text-on-surface-variant text-sm"
+          >
+            © 2024 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
+          </p>
+        </div>
       </div>
     </footer>
+
     <script>
-      // Simple scroll effect for navbar
+      // Scroll effect for navbar
       window.addEventListener("scroll", () => {
         const nav = document.getElementById("navbar");
         if (window.scrollY > 10) {
           nav.classList.add("shadow-sm");
         } else {
           nav.classList.remove("shadow-sm");
+        }
+      });
+
+      // Mobile Menu Toggle Functionality
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const menuIcon = document.getElementById("menu-icon");
+
+      mobileMenuButton.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.contains("hidden");
+        if (isHidden) {
+          mobileMenu.classList.remove("hidden");
+          menuIcon.textContent = "close";
+        } else {
+          mobileMenu.classList.add("hidden");
+          menuIcon.textContent = "menu";
         }
       });
     </script>

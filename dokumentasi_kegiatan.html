@@ -1,25 +1,23 @@
 <!doctype html>
-
 <html class="scroll-smooth" lang="id">
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Dokumentasi Kegiatan - KWT Sitara</title>
+
+    <!-- Scripts & Fonts -->
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
+
     <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
@@ -168,7 +166,6 @@
   <body
     class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container"
   >
-    <!-- Top Navigation Bar -->
     <nav
       class="bg-surface dark:bg-surface-container-lowest font-body-md text-body-md w-full top-0 sticky z-50 border-b border-primary/10 transition-all duration-300"
       id="navbar"
@@ -178,11 +175,10 @@
       >
         <a
           class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2"
-          href="index.html"
+          href="#"
         >
           <span
             class="material-symbols-outlined text-primary"
-            data-weight="fill"
             style="font-variation-settings: &quot;FILL&quot; 1"
             >eco</span
           >
@@ -191,17 +187,17 @@
         <!-- Desktop Navigation -->
         <div class="hidden md:flex items-center gap-8">
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="index.html"
             >Profil</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="katalog_produk.html"
             >Produk</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="manfaat.html"
             >Manfaat</a
           >
@@ -211,7 +207,7 @@
             >Kegiatan</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="kontak_pemesanan.html"
             >Kontak</a
           >
@@ -225,11 +221,58 @@
           </a>
         </div>
         <!-- Mobile Menu Button -->
-        <button aria-label="Menu" class="md:hidden text-primary p-2">
-          <span class="material-symbols-outlined">menu</span>
+        <button
+          id="mobile-menu-button"
+          aria-label="Menu"
+          class="md:hidden text-primary p-2 focus:outline-none"
+        >
+          <span id="menu-icon" class="material-symbols-outlined text-2xl"
+            >menu</span
+          >
         </button>
       </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden px-margin-mobile pt-2 pb-6 border-t border-primary/10 bg-surface dark:bg-surface-container-lowest"
+      >
+        <div class="flex flex-col gap-4">
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="index.html"
+            >Profil</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="katalog_produk.html"
+            >Produk</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="manfaat.html"
+            >Manfaat</a
+          >
+          <a
+            class="text-primary font-bold py-1 border-b border-primary/10"
+            href="dokumentasi_kegiatan.html"
+            >Kegiatan</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="kontak_pemesanan.html"
+            >Kontak</a
+          >
+          <a
+            class="inline-flex items-center justify-center w-full px-6 py-3 mt-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors duration-300"
+            href="#"
+          >
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
     </nav>
+
     <!-- Main Content -->
     <main>
       <!-- Hero Section -->
@@ -267,6 +310,7 @@
           </p>
         </div>
       </section>
+
       <!-- Gallery Section - Masonry Layout -->
       <section
         class="px-margin-mobile md:px-margin-desktop pb-stack-lg max-w-container-max mx-auto"
@@ -274,36 +318,42 @@
         <!-- Filter Categories -->
         <div class="flex flex-wrap gap-3 mb-stack-lg">
           <button
-            class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm"
+            class="px-5 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-sm transition-all"
+            type="button"
           >
             Semua Kegiatan
           </button>
           <button
             class="px-5 py-2 rounded-full bg-surface-container border border-primary/10 text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors"
+            type="button"
           >
             Panen
           </button>
           <button
             class="px-5 py-2 rounded-full bg-surface-container border border-primary/10 text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors"
+            type="button"
           >
             Pengolahan
           </button>
           <button
             class="px-5 py-2 rounded-full bg-surface-container border border-primary/10 text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors"
+            type="button"
           >
             Pertemuan Warga
           </button>
         </div>
-        <!-- Masonry Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter">
+
+        <!-- Masonry Grid Container -->
+        <div class="masonry-grid">
           <!-- Gallery Item 1 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Morning Harvest"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Panen Sayur Pagi"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9P3L_wQ576iAkvKKeNY3yBss9fDL32V5wwNAMQK04OLDmAYB--d_uhdtDF5MxInMigaEhiEZiHfrch_xnAq6mqKs68jvXLNsPY4CHfZ6H2fCEs23zMRJlb5k6jHfLRDA5C7Uta_ANxJwxkDAaIKjZJiUMwRdOaqO8EZIEQ0tq0Mzi51KZyi-QR25vfBZu3UCLFKGlHvCygr-7buCkVMrVPqPiG5uSM63Uiwu261V7BflNA-Trz399BQ"
               />
             </div>
@@ -312,26 +362,24 @@
                 class="inline-block px-2 py-1 bg-tertiary-fixed-dim/90 text-on-tertiary-fixed font-caption text-caption rounded mb-2"
                 >Panen</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Panen Sayur Pagi
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Memetik bayam segar sebelum matahari siang menyentuh daun.
               </p>
             </div>
-          </div>
+          </article>
+
           <!-- Gallery Item 2 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Sorting Produce"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Menyortir Hasil"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwOVv6AQXwMC4Vgibk1M18DXr2I03XRZWYo6WuDEssEglvJmcvYKY3iwHb6b_ieQMXy2Ez63WNWLBRl-LoP8aX_pi9vIKJBsH04yFV8NMQV7js8bU06eDlYqjZZ9HjLjX0itillcH-GLi-aqkADLFW6SauFH2NhI4hMNv6FTEdAZBoMzYOITS9SkORtqlGiDitb9r7ZGEFtHiSQhiqCWMm59cs2BSDhgw60fhCD8W7nJISo1AHQQCuag"
               />
             </div>
@@ -340,55 +388,51 @@
                 class="inline-block px-2 py-1 bg-tertiary-fixed-dim/90 text-on-tertiary-fixed font-caption text-caption rounded mb-2"
                 >Pengolahan</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Menyortir Hasil
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Pemilihan yang cermat memastikan hanya kualitas terbaik yang
                 sampai ke pasar komunitas kami.
               </p>
             </div>
-          </div>
+          </article>
+
           <!-- Gallery Item 3 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Community Meeting"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Perencanaan Bulanan"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5aDaphsr0JhTjB4GS5AE8zeHBKgSK7SgfDJhJlmOVTh49cmiDccClSP6h2JYfUO_B6RzzlC4wbkL9ER0YeAozDkbB9gk0alT1Td6fkNPxaRFpbY5sDszdImVMzc1gY0IWJ2fTwD4pd-UcrcVVwEd3qiZJNN6dDFAxM7y7YTDSfK9eDHtIo8KgEqDTrvaAVBeQYvVkljqXEbZ-tzIRBvxxqfc5kEVoLSyR-snM77jMItBqErtRFpS1xw"
               />
             </div>
             <div class="p-5">
               <span
                 class="inline-block px-2 py-1 bg-secondary-fixed/90 text-on-secondary-fixed-variant font-caption text-caption rounded mb-2"
-                >Komunitas</span
+                >Pertemuan Warga</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Perencanaan Bulanan
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Berdiskusi tentang rotasi tanaman dan distribusi dana komunitas.
               </p>
             </div>
-          </div>
+          </article>
+
           <!-- Gallery Item 4 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Packaging Tea"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Pengemasan Tradisional"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuACqK5-Fl8rGiQ8TQ9rm99RgbkbEBIjO_jJbEFlrFwCKeTJo6JmdE1JEl13LvtvhFcNLIKjSCb_xVlyq-iAoVdVE_EFeseefY3DKO-_tH0r8II6uSWciV5pgLU3OoEtCh2q-zIs8AN17tYH3BXl8wwVhY_W5y9vhiN05II89y_5BuWs6tA6QtKqdhWqTF-iXjl7kDntM5VwKtz8pi-xAm2AGou4ZQ08rSwzZ-R_41wKXMQxW3s_OdmOuw"
               />
             </div>
@@ -397,27 +441,25 @@
                 class="inline-block px-2 py-1 bg-tertiary-fixed-dim/90 text-on-tertiary-fixed font-caption text-caption rounded mb-2"
                 >Pengolahan</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Pengemasan Tradisional
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Menyiapkan racikan herbal khas kami dalam kemasan ramah
                 lingkungan.
               </p>
             </div>
-          </div>
+          </article>
+
           <!-- Gallery Item 5 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Walking back from fields"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Perjalanan Pulang"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5fNAeoU_eugKjgWFBqFH-PxNnicI4ECBqDTDHQdHfXxaZ5LWHYAlOvM0ERnslLedI4_ZC7Ap26uFeAOzhATi9WboJpk5NvuIXZ4aXEM2Fe8OZWoX7VvajwpVE_0oSIOD-sLtM-mvVsFfRa4IjkwH-0BLDfgnxvhEl1NSOGaWz0XfV2rrCHqgBHmp13p5wbI1ArknEX-GRIgg5bCNVJ5jmKIFPPoh6oFcaBQbRKoqKoVoucoYh1rnhdA"
               />
             </div>
@@ -426,57 +468,54 @@
                 class="inline-block px-2 py-1 bg-tertiary-fixed-dim/90 text-on-tertiary-fixed font-caption text-caption rounded mb-2"
                 >Panen</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Perjalanan Pulang
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Membawa hasil panen segar hari ini kembali ke pusat pengolahan.
               </p>
             </div>
-          </div>
+          </article>
+
           <!-- Gallery Item 6 -->
-          <div
-            class="group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
+          <article
+            class="masonry-item group relative rounded-lg overflow-hidden bg-surface-container-lowest border border-primary/10 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300"
           >
-            <div class="aspect-square overflow-hidden">
+            <div class="overflow-hidden">
               <img
-                alt="Preparing Soil"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                alt="Praktik Berkelanjutan"
+                class="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUbPyt31RMScLR_dq--q0A9FxJ-iVORbov2GlbrrUmGwITfjQZFDGRu29nUqqGtW9d5wgoOG7PPIx-MydTax_ub8pU_9QF-jB4jelPqDvzqqicSIKYcsHfEq3LxGbHZvZip6AXSqmISqCj4BKkrBO4zMRzSYRSwIplCPznlXIlQKab58p2Eh0q2Ajnj07unAodVUCaONrhpmdivFYV1-7XKfEc3uzAv1Zg5q7hXgqgK8mS98hSn0TRNw"
               />
             </div>
             <div class="p-5">
               <span
                 class="inline-block px-2 py-1 bg-tertiary-fixed-dim/90 text-on-tertiary-fixed font-caption text-caption rounded mb-2"
-                >Bertani</span
+                >Pengolahan</span
               >
-              <h3
-                class="font-headline-md text-headline-md text-primary mb-1 text-lg"
-              >
+              <h3 class="font-headline-md text-primary mb-1 text-lg">
                 Praktik Berkelanjutan
               </h3>
-              <p
-                class="font-body-md text-body-md text-on-surface-variant text-sm"
-              >
+              <p class="font-body-md text-on-surface-variant text-sm">
                 Menyiapkan kompos alami yang kaya untuk menutrisi tanaman
                 organik kami.
               </p>
             </div>
-          </div>
+          </article>
         </div>
+
         <div class="mt-12 text-center">
           <button
             class="inline-flex items-center gap-2 px-6 py-3 rounded-DEFAULT border border-primary text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors"
+            type="button"
           >
             Muat Lebih Banyak Kegiatan
             <span class="material-symbols-outlined text-sm">expand_more</span>
           </button>
         </div>
       </section>
+
       <!-- Story Block - Call to Action -->
       <section
         class="bg-tertiary-fixed py-stack-lg md:py-24 px-margin-mobile md:px-margin-desktop mt-stack-lg border-t border-primary/5"
@@ -500,21 +539,24 @@
             pertanian berkelanjutan.
           </p>
           <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <button
-              class="bg-primary text-on-primary font-label-md text-label-md px-8 py-3 rounded-DEFAULT hover:bg-primary/90 transition-colors"
+            <a
+              class="inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-8 py-3 rounded-DEFAULT hover:bg-primary/90 transition-colors"
+              href="katalog_produk.html"
             >
               Lihat Produk
-            </button>
-            <button
-              class="bg-transparent border border-primary/20 text-primary font-label-md text-label-md px-8 py-3 rounded-DEFAULT hover:bg-primary/5 transition-colors"
+            </a>
+            <a
+              class="inline-flex items-center justify-center bg-transparent border border-primary/20 text-primary font-label-md text-label-md px-8 py-3 rounded-DEFAULT hover:bg-primary/5 transition-colors"
+              href="index.html"
             >
               Baca Kisah Kami
-            </button>
+            </a>
           </div>
         </div>
       </section>
     </main>
-    <!-- Footer (Generated from JSON) -->
+
+    <!-- Footer -->
     <footer
       class="bg-surface-container-low dark:bg-surface-container-lowest w-full pb-stack-lg border-t border-primary/10 pt-12"
     >
@@ -534,7 +576,7 @@
             >
           </div>
           <p class="font-caption text-caption text-on-surface-variant">
-            © 2024 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
+            © 2026 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
           </p>
         </div>
         <div
@@ -542,22 +584,22 @@
         >
           <a
             class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
-            href="#"
+            href="index.html"
             >Tentang KWT</a
           >
           <a
             class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
-            href="#"
+            href="katalog_produk.html"
             >Katalog</a
           >
           <a
             class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
-            href="#"
+            href="kontak_pemesanan.html"
             >Panduan Pemesanan</a
           >
           <a
             class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
-            href="#"
+            href="kontak_pemesanan.html"
             >Lokasi</a
           >
           <a
@@ -568,5 +610,32 @@
         </div>
       </div>
     </footer>
+    <script>
+      // Scroll effect for navbar
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        if (window.scrollY > 10) {
+          nav.classList.add("shadow-sm");
+        } else {
+          nav.classList.remove("shadow-sm");
+        }
+      });
+
+      // Mobile Menu Toggle Functionality
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const menuIcon = document.getElementById("menu-icon");
+
+      mobileMenuButton.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.contains("hidden");
+        if (isHidden) {
+          mobileMenu.classList.remove("hidden");
+          menuIcon.textContent = "close";
+        } else {
+          mobileMenu.classList.add("hidden");
+          menuIcon.textContent = "menu";
+        }
+      });
+    </script>
   </body>
 </html>

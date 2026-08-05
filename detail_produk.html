@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="id">
   <head>
     <meta charset="utf-8" />
@@ -7,15 +6,11 @@
     <title>Paket Sayuran Khas - KWT Sitara</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Literata:opsz,wght@7..72,400;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;600;700&display=swap"
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
       rel="stylesheet"
     />
     <script id="tailwind-config">
@@ -101,25 +96,13 @@
             fontSize: {
               "headline-md": [
                 "24px",
-                {
-                  lineHeight: "32px",
-                  fontWeight: "600",
-                },
+                { lineHeight: "32px", fontWeight: "600" },
               ],
               "headline-lg": [
                 "32px",
-                {
-                  lineHeight: "40px",
-                  fontWeight: "600",
-                },
+                { lineHeight: "40px", fontWeight: "600" },
               ],
-              caption: [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  fontWeight: "500",
-                },
-              ],
+              caption: ["12px", { lineHeight: "16px", fontWeight: "500" }],
               "display-lg": [
                 "48px",
                 {
@@ -128,34 +111,13 @@
                   fontWeight: "700",
                 },
               ],
-              "body-md": [
-                "16px",
-                {
-                  lineHeight: "24px",
-                  fontWeight: "400",
-                },
-              ],
-              "label-md": [
-                "14px",
-                {
-                  lineHeight: "20px",
-                  fontWeight: "600",
-                },
-              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "label-md": ["14px", { lineHeight: "20px", fontWeight: "600" }],
               "headline-lg-mobile": [
                 "28px",
-                {
-                  lineHeight: "36px",
-                  fontWeight: "600",
-                },
+                { lineHeight: "36px", fontWeight: "600" },
               ],
-              "body-lg": [
-                "18px",
-                {
-                  lineHeight: "28px",
-                  fontWeight: "400",
-                },
-              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
             },
           },
         },
@@ -175,11 +137,10 @@
       >
         <a
           class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2"
-          href="index.html"
+          href="#"
         >
           <span
             class="material-symbols-outlined text-primary"
-            data-weight="fill"
             style="font-variation-settings: &quot;FILL&quot; 1"
             >eco</span
           >
@@ -188,7 +149,7 @@
         <!-- Desktop Navigation -->
         <div class="hidden md:flex items-center gap-8">
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="index.html"
             >Profil</a
           >
@@ -198,17 +159,17 @@
             >Produk</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="manfaat.html"
             >Manfaat</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="dokumentasi_kegiatan.html"
             >Kegiatan</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="kontak_pemesanan.html"
             >Kontak</a
           >
@@ -222,11 +183,58 @@
           </a>
         </div>
         <!-- Mobile Menu Button -->
-        <button aria-label="Menu" class="md:hidden text-primary p-2">
-          <span class="material-symbols-outlined">menu</span>
+        <button
+          id="mobile-menu-button"
+          aria-label="Menu"
+          class="md:hidden text-primary p-2 focus:outline-none"
+        >
+          <span id="menu-icon" class="material-symbols-outlined text-2xl"
+            >menu</span
+          >
         </button>
       </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden px-margin-mobile pt-2 pb-6 border-t border-primary/10 bg-surface dark:bg-surface-container-lowest"
+      >
+        <div class="flex flex-col gap-4">
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="index.html"
+            >Profil</a
+          >
+          <a
+            class="text-primary font-bold py-1 border-b border-primary/10"
+            href="katalog_produk.html"
+            >Produk</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="manfaat.html"
+            >Manfaat</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="dokumentasi_kegiatan.html"
+            >Kegiatan</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="kontak_pemesanan.html"
+            >Kontak</a
+          >
+          <a
+            class="inline-flex items-center justify-center w-full px-6 py-3 mt-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors duration-300"
+            href="#"
+          >
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
     </nav>
+
     <main class="flex-grow">
       <!-- Product Hero Section -->
       <section
@@ -238,49 +246,57 @@
             class="aspect-square bg-surface-container-lowest rounded-xl overflow-hidden border border-primary/10"
           >
             <img
-              class="w-full h-full object-cover"
-              data-alt="A high-quality, professional photograph of a beautifully arranged basket of fresh, vibrant green organic vegetables, including kale, spinach, and long beans. The setting is bright and airy with natural sunlight, sitting on a rustic wooden table against a clean white background. The aesthetic is 'Modern Rurality', fresh, fertile, and high-end organic farm-to-table."
+              id="main-product-img"
+              class="w-full h-full object-cover transition-opacity duration-300"
+              alt="Paket Sayuran Khas"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvmmrsERhMHtsrzSvyFy1kxnosKRh1OhCL-IfGXsWAXTo1iOADN5O7h9Y6Qh0C62nVjKYmsH3RGgrU9RLj9PLAf9_MjTubcx6aFXM_ZOKgL18YJYv0EfopUTyi4DzGlrDqAZXWt_F_73_K8hAGe-vZmlTqzHaOgifL6Rv4fXI_J-rtx_cGFiLYk0lm5niFRHOqz8PKNzarDMxgXeaMl4GOJoJpqppwgKsaQu-tGWS-Ku8kisUoL8JnGQ"
             />
           </div>
           <div class="grid grid-cols-4 gap-stack-sm">
             <button
-              class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border-2 border-primary"
+              class="thumb-btn aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border-2 border-primary focus:outline-none"
+              data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvmmrsERhMHtsrzSvyFy1kxnosKRh1OhCL-IfGXsWAXTo1iOADN5O7h9Y6Qh0C62nVjKYmsH3RGgrU9RLj9PLAf9_MjTubcx6aFXM_ZOKgL18YJYv0EfopUTyi4DzGlrDqAZXWt_F_73_K8hAGe-vZmlTqzHaOgifL6Rv4fXI_J-rtx_cGFiLYk0lm5niFRHOqz8PKNzarDMxgXeaMl4GOJoJpqppwgKsaQu-tGWS-Ku8kisUoL8JnGQ"
             >
               <img
                 class="w-full h-full object-cover"
-                data-alt="Close up shot of fresh organic kale leaves with water droplets, vibrant green, bright natural lighting, professional food photography style."
+                alt="Paket Sayuran"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvmmrsERhMHtsrzSvyFy1kxnosKRh1OhCL-IfGXsWAXTo1iOADN5O7h9Y6Qh0C62nVjKYmsH3RGgrU9RLj9PLAf9_MjTubcx6aFXM_ZOKgL18YJYv0EfopUTyi4DzGlrDqAZXWt_F_73_K8hAGe-vZmlTqzHaOgifL6Rv4fXI_J-rtx_cGFiLYk0lm5niFRHOqz8PKNzarDMxgXeaMl4GOJoJpqppwgKsaQu-tGWS-Ku8kisUoL8JnGQ"
+              />
+            </button>
+            <button
+              class="thumb-btn aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 focus:outline-none transition-opacity"
+              data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSqJC9HSCXPmc5dPpcsgL6IR5wKVkfQAZdkeLMg77jBp0dpKGo3RxjixC9jvNxZkFy9cBfsYUK-U559B8gm7QXjUYEqlxxoHlXwXkU7_TQz2pjQHMH4eYg8mc-Z3KtNQ1IxhUTNYPINjY8Ycs5sqlu8ORiscF_JSncAtGEAmXqElkYxe6EYrHvkOwmPSgkDPdb6GkQgizAGnBKBOR4-R8YkyHK-EWOA6CTIxUTSQ1m-y_bzSb-iF37QA"
+            >
+              <img
+                class="w-full h-full object-cover"
+                alt="Kale Organik"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSqJC9HSCXPmc5dPpcsgL6IR5wKVkfQAZdkeLMg77jBp0dpKGo3RxjixC9jvNxZkFy9cBfsYUK-U559B8gm7QXjUYEqlxxoHlXwXkU7_TQz2pjQHMH4eYg8mc-Z3KtNQ1IxhUTNYPINjY8Ycs5sqlu8ORiscF_JSncAtGEAmXqElkYxe6EYrHvkOwmPSgkDPdb6GkQgizAGnBKBOR4-R8YkyHK-EWOA6CTIxUTSQ1m-y_bzSb-iF37QA"
               />
             </button>
             <button
-              class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 transition-opacity"
+              class="thumb-btn aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 focus:outline-none transition-opacity"
+              data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLg1doKJCVkuHer_-iqj1cT4HuVYQQtv-FrSds6T86k7WgeQO_EL_XMG9A4n_zaKY8hywz5bpXShedL2t71TMdo0SQP5i3uXdbtwr4Y_LuyDSHh1fdg8FRR049XJ8dERZGhkHGZuew2Lt0nz4H49qYr94EsfE6HPDzQmm6V73g5pbqSbBnM1laBEEqpMtZ6ANEu__j-iiAqB1gUXiC_DI2I3C814Ncf_pMmbVauAJp7zmijNozy_pefw"
             >
               <img
                 class="w-full h-full object-cover"
-                data-alt="Close up shot of fresh organic spinach bunch, vibrant green, bright natural lighting, professional food photography style."
+                alt="Bayam Segar"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLg1doKJCVkuHer_-iqj1cT4HuVYQQtv-FrSds6T86k7WgeQO_EL_XMG9A4n_zaKY8hywz5bpXShedL2t71TMdo0SQP5i3uXdbtwr4Y_LuyDSHh1fdg8FRR049XJ8dERZGhkHGZuew2Lt0nz4H49qYr94EsfE6HPDzQmm6V73g5pbqSbBnM1laBEEqpMtZ6ANEu__j-iiAqB1gUXiC_DI2I3C814Ncf_pMmbVauAJp7zmijNozy_pefw"
               />
             </button>
             <button
-              class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 transition-opacity"
+              class="thumb-btn aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 focus:outline-none transition-opacity"
+              data-src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG9S4Hd937b0jU4l79B7slFbZPl6X73ikQk3VNKp5IlSre0sDXddwoSJN593BN6VUVhy_wIRqSPBZUBwqyaqsn5U_89qArqTeSku6rLzwLEIR9hW0ImX38SCtNg_XuVkR7luKXdCxHlV50b2W141EdObS3hx9tA23G7Kfn0xEPzZK49i7fxgJnJnSfEy9VQxokQuBdfKLVpcRzK0BiszS48QPL56n-jGaARVaURQcpBml9zdy3D-1jNw"
             >
               <img
                 class="w-full h-full object-cover"
-                data-alt="Close up shot of fresh long beans, vibrant green, bright natural lighting, professional food photography style."
+                alt="Kacang Panjang"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG9S4Hd937b0jU4l79B7slFbZPl6X73ikQk3VNKp5IlSre0sDXddwoSJN593BN6VUVhy_wIRqSPBZUBwqyaqsn5U_89qArqTeSku6rLzwLEIR9hW0ImX38SCtNg_XuVkR7luKXdCxHlV50b2W141EdObS3hx9tA23G7Kfn0xEPzZK49i7fxgJnJnSfEy9VQxokQuBdfKLVpcRzK0BiszS48QPL56n-jGaARVaURQcpBml9zdy3D-1jNw"
               />
-            </button>
-            <button
-              class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden border border-primary/10 opacity-70 hover:opacity-100 transition-opacity flex items-center justify-center bg-surface-container-low text-primary"
-            >
-              <span class="material-symbols-outlined">add_photo_alternate</span>
             </button>
           </div>
         </div>
         <!-- Product Info -->
         <div class="flex flex-col gap-stack-md py-4 md:py-8">
-          <!-- Badges -->
           <div class="flex flex-wrap gap-2">
             <span
               class="inline-flex items-center px-3 py-1 rounded-full bg-primary-fixed-dim/50 text-primary font-label-md text-label-md"
@@ -323,7 +339,7 @@
           </p>
           <div class="h-px w-full bg-surface-variant my-2"></div>
           <button
-            class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-2"
+            class="btn-order w-full bg-primary text-on-primary py-4 rounded-lg font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm flex items-center justify-center gap-2"
           >
             <span
               class="material-symbols-outlined"
@@ -337,12 +353,12 @@
           </p>
         </div>
       </section>
+
       <!-- Detailed Info Tabs (Bento Style Layout) -->
       <section
         class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg"
       >
         <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-          <!-- Manfaat -->
           <div
             class="bg-surface-container-lowest p-6 rounded-xl border border-primary/10 flex flex-col gap-4"
           >
@@ -367,7 +383,6 @@
               <li>Bebas residu bahan kimia berbahaya.</li>
             </ul>
           </div>
-          <!-- Asal -->
           <div
             class="bg-surface-container-lowest p-6 rounded-xl border border-primary/10 flex flex-col gap-4"
           >
@@ -390,7 +405,6 @@
               tanah dan kualitas hasil panen.
             </p>
           </div>
-          <!-- Saran Penyajian -->
           <div
             class="bg-surface-container-lowest p-6 rounded-xl border border-primary/10 flex flex-col gap-4"
           >
@@ -414,6 +428,7 @@
           </div>
         </div>
       </section>
+
       <!-- Social Impact Story Block -->
       <section class="bg-tertiary-fixed w-full py-stack-lg my-stack-lg">
         <div
@@ -446,12 +461,13 @@
           >
             <img
               class="w-full h-full object-cover"
-              data-alt="A warm, candid portrait of three Indonesian women farmers wearing traditional woven hats and modest clothing, smiling genuinely while tending to a lush, bright green organic vegetable garden. The lighting is golden hour, highlighting the fertile soil and vibrant crops. The aesthetic is documentary-style, authentic, modern rurality, empowering and grounded."
+              alt="Petani KWT Sitara"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFq4BAtGdJaIyEMuFN6Jxc1pBxxJcwEezbCaupi5Ox3DtaCxbRtUKFPdwvmxDFEufYxkFLypnAPM4AEbm58XyNexepLzX3lknap_9n5VvUE7SpyV5VbWegIfB-BZrgaLWDuOSTObnQ1uxwo9ifU8Vx-kjRMCVq02MvbgcUJqQhfpmlv5wLDiMpDBQsh6mIFhOMGXb3OHWq4FpRFmrBk58652AS4gGpzC20Nq0krYb-DCxFm6JUUNf0iw"
             />
           </div>
         </div>
       </section>
+
       <!-- Related Products -->
       <section
         class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg mb-stack-lg"
@@ -462,14 +478,13 @@
           Produk Lainnya
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-gutter">
-          <!-- Product Card 1 -->
           <div
             class="bg-surface-container-lowest rounded-xl border border-primary/10 overflow-hidden hover:shadow-md hover:bg-surface transition-all duration-300 group"
           >
             <div class="aspect-square bg-surface-container-low overflow-hidden">
               <img
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                data-alt="A professional studio shot of a beautifully packaged bag of Spicy Cassava Chips 'Keripik Singkong Pedas' on a crisp white background with a subtle sage green accent prop. Bright, clean lighting."
+                alt="Keripik Singkong"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAByZ5mtdZczVlodHhNvBgjCjzjSYtlBJoEhM5u5ajzQpJKL1opH5ox1sRpwa7GyqMUy4ezbAaaU-Ll62yynkpPXJpGh50QrVXP1zEqDIYzzGxmhAcAwFT24i53zjo9LnOYuYeZmtbIayUFAv723Q8f8Heik2aDq8wvax8d8nv4VjcOnJkI_DfG0CdOwY4S3R9UdKogVPrnENfHBEdOweCEOFQJGl4wbrm777viDjaZ4-IvYNE5z3dyzA"
               />
             </div>
@@ -489,14 +504,13 @@
               </div>
             </div>
           </div>
-          <!-- Product Card 2 -->
           <div
             class="bg-surface-container-lowest rounded-xl border border-primary/10 overflow-hidden hover:shadow-md hover:bg-surface transition-all duration-300 group"
           >
             <div class="aspect-square bg-surface-container-low overflow-hidden">
               <img
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                data-alt="A jar of rich, dark raw honey with a wooden dipper resting beside it on a white marble surface. Bright natural light, high-end organic farm aesthetic."
+                alt="Madu Hutan"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHpaFoHQr6_YHwt56K8FRqgENmfsBPUNHqtFEaLbUWfhbsMtucB_Tie-xPBINA28I_4PUSgeZL_Ss5vAiNpXBh0_6F-_sGA67JQaWGBmdOP3Qm0Mt-dVo8kkCamZTM0UWxwVQWods3ELDI3cuLBfjHiuEfUr3pY80wJGqWM0uGJuYx6H7EE5nlRSxPy7ytBpu_Ie-3ci6qH4ocUcc-yuPWeNsT9yYjcrThu2LbdFXieZ4PdAUdja-MVg"
               />
             </div>
@@ -516,14 +530,13 @@
               </div>
             </div>
           </div>
-          <!-- Product Card 3 -->
           <div
             class="bg-surface-container-lowest rounded-xl border border-primary/10 overflow-hidden hover:shadow-md hover:bg-surface transition-all duration-300 group"
           >
             <div class="aspect-square bg-surface-container-low overflow-hidden">
               <img
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                data-alt="A bundle of fresh lemongrass stalks tied with a rustic twine, resting on a clean white surface with subtle green shadows. Fresh, modern rurality aesthetic."
+                alt="Serai Segar"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmrPn4uCmQ5YaGgtH6H9Mrqnb3E56cfaS2rHQgRWj_daDng85QI3_Ba6HxrgiYya9EYpZmV2L7cX3sKr7Fml6kh0acFB0Ksij_CfGFFj3WY6l-2aNgQ4m80z9njeurK_A1A2ejhjLFgGIPSgoZfDsZBM_srIoPhIvGyggoUw5gFFOyUsyXv4SnLjAZ172_xGpnJh5cP_XNEbPiCCLF1fNuMECmO72_P8gkoD_u7eHT9pOVkhR_3tF5aw"
               />
             </div>
@@ -543,14 +556,13 @@
               </div>
             </div>
           </div>
-          <!-- Product Card 4 -->
           <div
             class="bg-surface-container-lowest rounded-xl border border-primary/10 overflow-hidden hover:shadow-md hover:bg-surface transition-all duration-300 group hidden md:block"
           >
             <div class="aspect-square bg-surface-container-low overflow-hidden">
               <img
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                data-alt="A rustic woven basket filled with colorful fresh organic tomatoes, bright reds and oranges, clean white background, professional food photography."
+                alt="Tomat Ceri"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE6Sj8GVT9rB9K715CiepymXSD5ksV0LtqoSzrsRz1_6CHinF0XeTtB05j3hK0kQqkL4Jhi1jhDBbL8kBglqQcFOFN5T2GKzA54OcGNOGUCx9_FrFOkK7DrpOG7tIYoW4D2xPEAwxxz-tBQIfjfzpx_LuFdc24zFn58BJlw14Eg8BmDmcPjaO8Ox6pH4pGY3l7EuhgegwmaddRr4Uj3xYvwOITsPVKC1nz0Q13rpPZ9SlwSrOlz5UX2g"
               />
             </div>
@@ -573,6 +585,7 @@
         </div>
       </section>
     </main>
+
     <!-- Footer -->
     <footer
       class="bg-surface-container-low dark:bg-surface-container-lowest w-full pb-stack-lg border-t border-primary/10 pt-12"
@@ -593,39 +606,68 @@
             >
           </div>
           <p class="font-caption text-caption text-on-surface-variant">
-            © 2024 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
+            © 2026 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
           </p>
         </div>
         <div
           class="col-span-1 md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-sm md:justify-end items-start pt-2"
         >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200"
             href="#"
             >Tentang KWT</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200"
             href="#"
             >Katalog</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200"
             href="#"
             >Panduan Pemesanan</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200"
             href="#"
             >Lokasi</a
           >
           <a
-            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant font-body-md hover:text-primary transition-colors duration-200"
             href="#"
             >Kebijakan Privasi</a
           >
         </div>
       </div>
     </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+      // Scroll effect for navbar
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        if (window.scrollY > 10) {
+          nav.classList.add("shadow-sm");
+        } else {
+          nav.classList.remove("shadow-sm");
+        }
+      });
+
+      // Mobile Menu Toggle Functionality
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const menuIcon = document.getElementById("menu-icon");
+
+      mobileMenuButton.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.contains("hidden");
+        if (isHidden) {
+          mobileMenu.classList.remove("hidden");
+          menuIcon.textContent = "close";
+        } else {
+          mobileMenu.classList.add("hidden");
+          menuIcon.textContent = "menu";
+        }
+      });
+    </script>
   </body>
 </html>

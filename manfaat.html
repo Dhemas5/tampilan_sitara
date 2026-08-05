@@ -142,11 +142,10 @@
       >
         <a
           class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2"
-          href="index.html"
+          href="#"
         >
           <span
             class="material-symbols-outlined text-primary"
-            data-weight="fill"
             style="font-variation-settings: &quot;FILL&quot; 1"
             >eco</span
           >
@@ -155,12 +154,12 @@
         <!-- Desktop Navigation -->
         <div class="hidden md:flex items-center gap-8">
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="index.html"
             >Profil</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="katalog_produk.html"
             >Produk</a
           >
@@ -170,12 +169,12 @@
             >Manfaat</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="dokumentasi_kegiatan.html"
             >Kegiatan</a
           >
           <a
-            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            class="text-on-surface-variant hover:text-primary transition-colors duration-200"
             href="kontak_pemesanan.html"
             >Kontak</a
           >
@@ -189,11 +188,58 @@
           </a>
         </div>
         <!-- Mobile Menu Button -->
-        <button aria-label="Menu" class="md:hidden text-primary p-2">
-          <span class="material-symbols-outlined">menu</span>
+        <button
+          id="mobile-menu-button"
+          aria-label="Menu"
+          class="md:hidden text-primary p-2 focus:outline-none"
+        >
+          <span id="menu-icon" class="material-symbols-outlined text-2xl"
+            >menu</span
+          >
         </button>
       </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden px-margin-mobile pt-2 pb-6 border-t border-primary/10 bg-surface dark:bg-surface-container-lowest"
+      >
+        <div class="flex flex-col gap-4">
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="index.html"
+            >Profil</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="katalog_produk.html"
+            >Produk</a
+          >
+          <a
+            class="text-primary font-bold relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-secondary after:rounded-full hover:text-primary transition-colors duration-200"
+            href="manfaat.html"
+            >Manfaat</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="dokumentasi_kegiatan.html"
+            >Kegiatan</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary py-1 border-b border-primary/10"
+            href="kontak_pemesanan.html"
+            >Kontak</a
+          >
+          <a
+            class="inline-flex items-center justify-center w-full px-6 py-3 mt-2 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors duration-300"
+            href="#"
+          >
+            Pesan Sekarang
+          </a>
+        </div>
+      </div>
     </nav>
+
     <main class="w-full">
       <!-- Hero Section -->
       <section
@@ -458,7 +504,7 @@
                 <button
                   class="w-full sm:w-auto bg-on-primary-container text-primary-container font-label-md text-label-md px-8 py-4 rounded-lg hover:bg-white transition-colors shadow-sm"
                 >
-                  Lihat Katalog Produk
+                  <a href="katalog_produk.html"> Lihat Katalog Produk </a>
                 </button>
                 <button
                   class="w-full sm:w-auto border border-on-primary-container/30 text-on-primary-container font-label-md text-label-md px-8 py-4 rounded-lg hover:bg-on-primary-container/10 transition-colors"
@@ -525,5 +571,32 @@
         </div>
       </div>
     </footer>
+    <script>
+      // Scroll effect for navbar
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        if (window.scrollY > 10) {
+          nav.classList.add("shadow-sm");
+        } else {
+          nav.classList.remove("shadow-sm");
+        }
+      });
+
+      // Mobile Menu Toggle Functionality
+      const mobileMenuButton = document.getElementById("mobile-menu-button");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const menuIcon = document.getElementById("menu-icon");
+
+      mobileMenuButton.addEventListener("click", () => {
+        const isHidden = mobileMenu.classList.contains("hidden");
+        if (isHidden) {
+          mobileMenu.classList.remove("hidden");
+          menuIcon.textContent = "close";
+        } else {
+          mobileMenu.classList.add("hidden");
+          menuIcon.textContent = "menu";
+        }
+      });
+    </script>
   </body>
 </html>
