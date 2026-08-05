@@ -1,0 +1,632 @@
+<!doctype html>
+
+<html lang="en" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>KWT Sitara - Katalog Produk</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              secondary: "#7d562d",
+              "surface-container": "#edeeef",
+              "on-tertiary-container": "#cec2a4",
+              "on-primary-fixed-variant": "#23501e",
+              "on-secondary": "#ffffff",
+              "surface-container-low": "#f3f4f5",
+              "primary-fixed": "#bcf0ae",
+              background: "#f8f9fa",
+              "surface-container-high": "#e7e8e9",
+              "tertiary-fixed": "#eee2c2",
+              "secondary-fixed": "#ffdcbd",
+              "error-container": "#ffdad6",
+              "surface-bright": "#f8f9fa",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#211b08",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#002201",
+              "inverse-surface": "#2e3132",
+              "tertiary-fixed-dim": "#d2c6a7",
+              "tertiary-container": "#585038",
+              "primary-container": "#2d5a27",
+              "outline-variant": "#c2c9bb",
+              primary: "#154212",
+              "inverse-primary": "#a1d494",
+              outline: "#72796e",
+              tertiary: "#403923",
+              "inverse-on-surface": "#f0f1f2",
+              "surface-container-highest": "#e1e3e4",
+              "on-background": "#191c1d",
+              "on-secondary-fixed": "#2c1600",
+              "on-error": "#ffffff",
+              "on-surface": "#191c1d",
+              "on-secondary-container": "#7a532a",
+              "surface-tint": "#3b6934",
+              "secondary-fixed-dim": "#f0bd8b",
+              "on-tertiary-fixed-variant": "#4e462f",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-container": "#9dd090",
+              "secondary-container": "#ffca98",
+              "surface-dim": "#d9dadb",
+              "on-error-container": "#93000a",
+              error: "#ba1a1a",
+              "surface-variant": "#e1e3e4",
+              "primary-fixed-dim": "#a1d494",
+              surface: "#f8f9fa",
+              "on-surface-variant": "#42493e",
+              "on-secondary-fixed-variant": "#623f18",
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-md": "16px",
+              gutter: "24px",
+              base: "8px",
+              "margin-mobile": "16px",
+              "container-max": "1200px",
+              "stack-lg": "32px",
+              "stack-sm": "8px",
+              "margin-desktop": "48px",
+            },
+            fontFamily: {
+              "label-md": ["Plus Jakarta Sans"],
+              caption: ["Plus Jakarta Sans"],
+              "display-lg": ["Literata"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-lg-mobile": ["Literata"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-md": ["Literata"],
+              "headline-lg": ["Literata"],
+            },
+            fontSize: {
+              "label-md": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+              caption: ["12px", { lineHeight: "16px", fontWeight: "500" }],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .product-card {
+        transition: all 0.3s ease;
+      }
+      .product-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 20px -5px rgba(21, 66, 18, 0.05);
+        background-color: #f3f4f5;
+      }
+      .origin-badge {
+        background-color: rgba(188, 240, 174, 0.5);
+        color: #154212;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-background antialiased font-body-md text-body-md"
+  >
+    <!-- TopNavBar -->
+    <nav
+      class="bg-surface dark:bg-surface-container-lowest font-body-md text-body-md w-full top-0 sticky z-50 border-b border-primary/10 transition-all duration-300"
+      id="navbar"
+    >
+      <div
+        class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto"
+      >
+        <a
+          class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2"
+          href="index.html"
+        >
+          <span
+            class="material-symbols-outlined text-primary"
+            data-weight="fill"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >eco</span
+          >
+          KWT Sitara
+        </a>
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-8">
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            href="index.html"
+            >Profil</a
+          >
+          <a
+            class="text-primary font-bold relative after:content-[''] after:absolute after:-bottom-1 after:left-1/2 after:-translate-x-1/2 after:w-1 after:h-1 after:bg-secondary after:rounded-full hover:text-primary transition-colors duration-200"
+            href="katalog_produk.html"
+            >Produk</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            href="manfaat.html"
+            >Manfaat</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            href="dokumentasi_kegiatan.html"
+            >Kegiatan</a
+          >
+          <a
+            class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-200"
+            href="kontak_pemesanan.html"
+            >Kontak</a
+          >
+        </div>
+        <div class="hidden md:block">
+          <a
+            class="inline-flex items-center justify-center px-6 py-2.5 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:bg-primary-container transition-colors duration-300"
+            href="#"
+          >
+            Pesan Sekarang
+          </a>
+        </div>
+        <!-- Mobile Menu Button -->
+        <button aria-label="Menu" class="md:hidden text-primary p-2">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </nav>
+    <main class="w-full">
+      <!-- Hero Header -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg md:py-24 text-center"
+      >
+        <h1 class="font-display-lg text-display-lg text-primary mb-stack-md">
+          Segar dari Kebun Kami
+        </h1>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto"
+        >
+          Temukan berbagai produk natural yang ditanam dengan kasih sayang oleh
+          wanita tani KWT Sitara. Setiap pembelian Anda mendukung komunitas
+          petani lokal kami.
+        </p>
+      </section>
+      <!-- Filters -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-stack-lg flex flex-wrap gap-stack-sm justify-center"
+      >
+        <button
+          class="px-5 py-2.5 rounded-full border border-primary/20 text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors bg-primary/10 font-bold"
+        >
+          Semua Produk
+        </button>
+        <button
+          class="px-5 py-2.5 rounded-full border border-primary/20 text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors"
+        >
+          Sayuran Segar
+        </button>
+        <button
+          class="px-5 py-2.5 rounded-full border border-primary/20 text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors"
+        >
+          Camilan &amp; Keripik
+        </button>
+        <button
+          class="px-5 py-2.5 rounded-full border border-primary/20 text-primary font-label-md text-label-md hover:bg-primary/5 transition-colors"
+        >
+          Herbal &amp; Rempah
+        </button>
+      </section>
+      <!-- Product Grid -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-24"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter auto-rows-fr"
+        >
+          <!-- Product Card 1 (Featured) -->
+          <div
+            class="product-card bg-surface-container-lowest border border-primary/10 rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div class="relative h-48 w-full">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="Signature Veggie Bundle"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRB9mpE6wFItHrn6poLdI_KHyfrRX1sf0dK6GNWB00LbK2q4LaJQbCMCNgykEnEfj4NVmefsE_Ex5FhFS8cxNywpBn5s8hRx3XI4yINS9QNfI8xcTDozqRh_Q5pJP0RHtjQaiO8tf4w0pNWyi_KKhaxbOga_Wu4ISuarmCQhX_ej4rVPeQRjW5HkCOlpFX5LfE3CyBI3NzGlxb2cvEmM3nL1Zz10EoyTNsGXgDOs6o5JEenP93-Dj_ww"
+              />
+              <div class="absolute top-4 left-4 flex flex-col gap-2">
+                <span
+                  class="bg-surface-container-lowest/95 backdrop-blur-sm text-primary px-3 py-1 rounded-full font-label-md text-label-md text-xs shadow-sm border border-primary/10 inline-block w-max"
+                >
+                  Sayuran Segar
+                </span>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between">
+              <div>
+                <div class="flex justify-between items-start mb-2">
+                  <h3
+                    class="font-headline-md text-headline-md text-primary text-xl"
+                  >
+                    Paket Sayur Premium
+                  </h3>
+                </div>
+                <span
+                  class="font-label-md text-label-md text-primary-container font-bold text-lg block mb-2"
+                  >Rp 75.000</span
+                >
+                <div class="mb-3">
+                  <span
+                    class="text-xs text-on-surface-variant bg-surface-container-high px-2 py-1 rounded inline-block"
+                    >Kaya Vitamin &amp; Mineral</span
+                  >
+                </div>
+                <p
+                  class="text-on-surface-variant font-body-md text-body-md text-sm mb-4 line-clamp-3"
+                >
+                  Pilihan terbaik dari panen harian kami. Termasuk selada
+                  renyah, tomat pusaka berair, dan kemangi wangi.
+                </p>
+              </div>
+              <a
+                class="w-full bg-primary/10 text-primary font-label-md text-label-md px-4 py-2.5 rounded-lg hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-2 mt-auto"
+                href="#"
+                ><span class="material-symbols-outlined text-[18px]">info</span>
+                Lihat Detail</a
+              >
+            </div>
+          </div>
+          <!-- Product Card 2 -->
+          <div
+            class="product-card bg-surface-container-lowest border border-primary/10 rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div class="relative h-48 w-full">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="Spicy Cassava Chips"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJdrh08tBpTAkziZvA412AKzZh2SX-JpeP6aSGzbDZLbcgDqaG9NqSJr_IB8PcSnJkPuRhxO06phqZXTB7dN9bgSEs8n4GTBhBLtjhFyu93kc-HVroWzsYdfx2mRRtXqt0KajIXUg5ZgSxVB1_ycnhoGnGWfHcXjPm4AZ2S4heGJhMk0T7jCb3zayinXNOnv9sIgm3MJfVvRVu4YzMfWkFVyrAl8M2ieMsZosLp-zv_ie7CMz58iwPfg"
+              />
+              <div class="absolute top-4 left-4 flex flex-col gap-2">
+                <span
+                  class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label-md text-label-md text-xs shadow-sm inline-block w-max"
+                >
+                  Terlaris
+                </span>
+                <span
+                  class="bg-surface-container-lowest/95 backdrop-blur-sm text-primary px-3 py-1 rounded-full font-label-md text-label-md text-xs shadow-sm border border-primary/10 inline-block w-max"
+                >
+                  Camilan &amp; Keripik
+                </span>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between">
+              <div>
+                <div class="flex justify-between items-start mb-2">
+                  <h3
+                    class="font-headline-md text-headline-md text-primary text-xl"
+                  >
+                    Keripik Singkong Pedas
+                  </h3>
+                </div>
+                <span
+                  class="font-label-md text-label-md text-primary-container font-bold text-lg block mb-2"
+                  >Rp 15.000</span
+                >
+                <div class="mb-3">
+                  <span
+                    class="text-xs text-on-surface-variant bg-surface-container-high px-2 py-1 rounded inline-block"
+                    >Bebas Pengawet</span
+                  >
+                </div>
+                <p
+                  class="text-on-surface-variant font-body-md text-body-md text-sm mb-4 line-clamp-3"
+                >
+                  Singkong lokal yang diiris tipis, digoreng garing sempurna,
+                  dan dibumbui dengan racikan bumbu pedas rahasia kami.
+                </p>
+              </div>
+              <a
+                class="w-full bg-primary/10 text-primary font-label-md text-label-md px-4 py-2.5 rounded-lg hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-2 mt-auto"
+                href="#"
+                ><span class="material-symbols-outlined text-[18px]">info</span>
+                Lihat Detail</a
+              >
+            </div>
+          </div>
+          <!-- Product Card 3 -->
+          <div
+            class="product-card bg-surface-container-lowest border border-primary/10 rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div class="relative h-48 w-full">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="Turmeric Powder"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWuSdRGQkDh0hnVytCW74vt1f42Qak-nBQwydmj12TOSvqdwEmhBJNq1BDNr4RLZv702QtmvlB0nuC9Fr1pt3ISX8FvQjciw-OSrUtq2EZA5xuPdZkVVhyvilGRIUJDEH3bcCboENLAojWst6Gql2t2BCeVSh96O-duai6XSn26MLV9QrUUuGUvaNT3dMJnLkIEgD2z0Xi21mfsBqB1CGlaSfLBHfBTZ7V4xffuq3VD7Jqw_EdtfEvKg"
+              />
+              <div class="absolute top-4 left-4 flex flex-col gap-2">
+                <span
+                  class="bg-surface-container-lowest/95 backdrop-blur-sm text-primary px-3 py-1 rounded-full font-label-md text-label-md text-xs shadow-sm border border-primary/10 inline-block w-max"
+                >
+                  Herbal &amp; Rempah
+                </span>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between">
+              <div>
+                <h3
+                  class="font-headline-md text-headline-md text-primary text-xl mb-2"
+                >
+                  Bubuk Kunyit
+                </h3>
+                <span
+                  class="font-label-md text-label-md text-primary-container font-bold text-lg block mb-2"
+                  >Rp 25.000</span
+                >
+                <div class="mb-3">
+                  <span
+                    class="text-xs text-on-surface-variant bg-surface-container-high px-2 py-1 rounded inline-block"
+                    >Kaya Antioksidan</span
+                  >
+                </div>
+                <p
+                  class="text-on-surface-variant font-body-md text-body-md text-sm mb-4 line-clamp-3"
+                >
+                  100% murni, ditanam secara lokal, dikeringkan di bawah sinar
+                  matahari dan digiling halus untuk rasa dan manfaat kesehatan
+                  yang maksimal.
+                </p>
+              </div>
+              <a
+                class="w-full bg-primary/10 text-primary font-label-md text-label-md px-4 py-2.5 rounded-lg hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-2 mt-auto"
+                href="#"
+                ><span class="material-symbols-outlined text-[18px]">info</span>
+                Lihat Detail</a
+              >
+            </div>
+          </div>
+          <!-- Product Card 4 -->
+          <div
+            class="product-card bg-surface-container-lowest border border-primary/10 rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-md transition-shadow"
+          >
+            <div class="relative h-48 w-full">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="Liquid Palm Sugar"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIL0L-sD6rXL78dEMmVJ4Tjl53eZLKK2j1syxj6Ni4jp4wks-w_9XgSa3q7rNX259eiQo3lcKzJTBMjb7V0datsbKvo6RmyiVumH3u03zgDtVbxeFeUahtz0Zyz1Htd73RoY6FEu2O3U7oI7LbP8OQDMP9raCdOwxSLOu0my1duPHyQZ7xtDaBJeJe1PaldVZ8fUPEChzsB3Q9tySzCL0VUGI17JbfAwkb8oFpOZQHBw1ZiBNEsFktBQ"
+              />
+              <div class="absolute top-4 left-4 flex flex-col gap-2">
+                <span
+                  class="bg-surface-container-lowest/95 backdrop-blur-sm text-primary px-3 py-1 rounded-full font-label-md text-label-md text-xs shadow-sm border border-primary/10 inline-block w-max"
+                >
+                  Kebutuhan Dapur
+                </span>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between">
+              <div>
+                <h3
+                  class="font-headline-md text-headline-md text-primary text-xl mb-2"
+                >
+                  Gula Aren Cair
+                </h3>
+                <span
+                  class="font-label-md text-label-md text-primary-container font-bold text-lg block mb-2"
+                  >Rp 35.000</span
+                >
+                <div class="mb-3">
+                  <span
+                    class="text-xs text-on-surface-variant bg-surface-container-high px-2 py-1 rounded inline-block"
+                    >Indeks Glikemik Rendah</span
+                  >
+                </div>
+                <p
+                  class="text-on-surface-variant font-body-md text-body-md text-sm mb-4 line-clamp-3"
+                >
+                  Kental, kaya rasa, dan manis alami. Dipanen dari pohon aren
+                  kami sendiri dan diproses secara tradisional tanpa bahan
+                  tambahan.
+                </p>
+              </div>
+              <a
+                class="w-full bg-primary/10 text-primary font-label-md text-label-md px-4 py-2.5 rounded-lg hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-2 mt-auto"
+                href="#"
+                ><span class="material-symbols-outlined text-[18px]">info</span>
+                Lihat Detail</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Informasi Manfaat Produk Section (New) -->
+      <section
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 mb-16"
+      >
+        <div class="text-center mb-12">
+          <h2 class="font-headline-lg text-headline-lg text-primary mb-4">
+            Mengapa Memilih Produk Kami?
+          </h2>
+          <p
+            class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+          >
+            Keunggulan KWT Sitara dalam setiap produk yang kami tawarkan.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-surface-container-low p-8 rounded-2xl border border-primary/5 text-center flex flex-col items-center hover:bg-surface-container transition-colors"
+          >
+            <div
+              class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-primary"
+            >
+              <span class="material-symbols-outlined text-3xl">psychiatry</span>
+            </div>
+            <h3 class="font-headline-md text-xl text-primary mb-3">
+              Tanpa Pestisida
+            </h3>
+            <p class="text-on-surface-variant text-sm">
+              Sayuran dan rempah kami ditanam secara alami tanpa bahan kimia
+              berbahaya, menjaga kesehatan keluarga Anda.
+            </p>
+          </div>
+          <div
+            class="bg-surface-container-low p-8 rounded-2xl border border-primary/5 text-center flex flex-col items-center hover:bg-surface-container transition-colors"
+          >
+            <div
+              class="w-16 h-16 bg-secondary-fixed rounded-full flex items-center justify-center mb-6 text-secondary"
+            >
+              <span class="material-symbols-outlined text-3xl"
+                >agriculture</span
+              >
+            </div>
+            <h3 class="font-headline-md text-xl text-primary mb-3">
+              Langsung dari Kebun
+            </h3>
+            <p class="text-on-surface-variant text-sm">
+              Dipanen setiap pagi dan langsung dikirim, memastikan kesegaran dan
+              nutrisi optimal sampai ke dapur Anda.
+            </p>
+          </div>
+          <div
+            class="bg-surface-container-low p-8 rounded-2xl border border-primary/5 text-center flex flex-col items-center hover:bg-surface-container transition-colors"
+          >
+            <div
+              class="w-16 h-16 bg-tertiary-fixed rounded-full flex items-center justify-center mb-6 text-tertiary"
+            >
+              <span class="material-symbols-outlined text-3xl">group</span>
+            </div>
+            <h3 class="font-headline-md text-xl text-primary mb-3">
+              Dampak Sosial
+            </h3>
+            <p class="text-on-surface-variant text-sm">
+              Setiap pembelian Anda langsung mendukung kesejahteraan dan
+              pemberdayaan petani wanita di desa kami.
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Story Block Callout -->
+      <section
+        class="bg-tertiary-fixed-dim/20 py-stack-lg md:py-24 mb-24 rounded-3xl mx-4 md:mx-auto max-w-[calc(100%-2rem)] md:max-w-container-max"
+      >
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row items-center gap-stack-lg"
+        >
+          <div class="flex-1">
+            <h2
+              class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4"
+            >
+              Ditanam dengan Kasih Sayang, Dibagikan dengan Bangga.
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+              Setiap produk dalam katalog kami menceritakan kisah dedikasi. Dari
+              benih hingga ke rak, wanita KWT Sitara mencurahkan hati mereka
+              untuk membawa yang terbaik dari tanah kami langsung ke meja Anda.
+            </p>
+            <a
+              class="inline-flex items-center gap-2 text-primary font-label-md text-label-md hover:text-primary-container transition-colors font-bold"
+              href="#"
+            >
+              Pelajari tentang proses kami
+              <span class="material-symbols-outlined text-[18px]"
+                >arrow_forward</span
+              >
+            </a>
+          </div>
+          <div
+            class="flex-1 w-full h-64 md:h-80 rounded-2xl overflow-hidden relative shadow-md"
+          >
+            <img
+              class="w-full h-full object-cover"
+              data-alt="Portrait of farmer"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4MGxU1HGAznZk9jgc1-U-AImQcjyUxob9b_XkuWtcGpoRNN-d0uD2ehDeHktt48nezxaTVDWyII27VvUtiheL4ql1Mb0ZiMltnJ6J4EzqJ7P4k5GMBL3ywbqaYSO3Wd1TjOlw2E5eJvyFOXtqzpc4ieUjGiU08BIP_ij-13Nvb4y2QBiQ5Z_sf9e1NYfAtYtHm03mR0SuVIqgmrkx87PuBgEFIpCgxgZYMacodhmQ4-pivTux8yK9Mg"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-low dark:bg-surface-container-lowest w-full pb-stack-lg border-t border-primary/10 pt-12"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+      >
+        <!-- Brand Column -->
+        <div class="col-span-1 md:col-span-1 mb-stack-md md:mb-0">
+          <div class="flex items-center gap-2 mb-4">
+            <span
+              class="material-symbols-outlined text-primary text-3xl"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >eco</span
+            >
+            <span
+              class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight"
+              >KWT Sitara</span
+            >
+          </div>
+          <p class="font-caption text-caption text-on-surface-variant">
+            © 2024 KWT Sitara. Memberdayakan Komunitas Petani Lokal.
+          </p>
+        </div>
+        <!-- Links Column -->
+        <div
+          class="col-span-1 md:col-span-3 flex flex-wrap gap-x-gutter gap-y-stack-sm md:justify-end items-start pt-2"
+        >
+          <a
+            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            href="#"
+            >Tentang KWT</a
+          >
+          <a
+            class="text-primary font-bold font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            href="#"
+            >Katalog</a
+          >
+          <a
+            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            href="#"
+            >Panduan Pemesanan</a
+          >
+          <a
+            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            href="#"
+            >Lokasi</a
+          >
+          <a
+            class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200"
+            href="#"
+            >Kebijakan Privasi</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
